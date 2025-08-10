@@ -1,0 +1,15 @@
+# Ignore node modules folder
+node_modules/
+
+# Ignore all build files except .gitkeep
+build/*
+!build/.gitkeep
+
+# Mac system junk files
+.DS_Store
+
+# Optional npm/yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
