@@ -1,0 +1,81 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  } 
+  body {
+    display: flex;
+    justify-content: center;  
+    align-items: center;     
+    background-image: url('https://fso-lms4-immortal-assets.s3.us-east-1.amazonaws.com/197188/2024_9_28/6542eb47-2441-462c-857d-08cb782e1f0d/car-finder-bg.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIARE7PEONU35M5ITYW%2F20250810%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250810T222128Z&X-Amz-Expires=3600&X-Amz-Signature=943133540ebe58dfd11f8220f84969b73dc8ae2d294a1788a933fcb4f21a3ed2&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22car-finder-bg.jpg%22&x-id=GetObject'); 
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat; 
+  }
+  main { 
+    // background-color: lightgray; 
+    padding: 2rem 1rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 .5rem rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;   /* space between elements */
+    min-width: 5rem; 
+    align-items: center;
+  }
+  
+  select {  /* form */
+    background-color: #d3d3d3;     /* light blue */
+    border: .07rem solid #333;        /* dark border */
+    border-radius: .25rem;            
+    padding: .5rem .75rem; 
+    min-width: 7rem;            /* space inside */
+    font-size: 1rem;
+    color: #000;
+    cursor: pointer;
+    outline: none;
+    transition: background-color 0.3s ease;
+  }
+  label {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    font-size: 0.85rem;
+    font-weight: bold;
+  }
+  
+  label select {
+    margin-top: 0.3rem;
+    padding-top: 0.6rem; /* extra space for floating label */
+  }
+  
+  label::before {
+    content: attr(data-label); /* will pull text from label attribute */
+    position: absolute;
+    top: -0.6rem;
+    left: 0.5rem;
+    background-color: lightgray;
+    padding: 0 0.3rem;
+    font-size: 0.75rem;
+    color: #333;
+  }
+  
+  select:hover {
+    background-color: #74a9ff;     /* darker blue on hover */
+  }
+  button {
+    background-color: #ff7f50;     /* coral */
+    border: none;
+    border-radius: .25rem;
+    padding: .5rem .75rem;
+    font-size:1rem;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #e76a43;     /* darker coral on hover */
+  }
+  
+  
