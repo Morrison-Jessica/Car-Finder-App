@@ -12,16 +12,24 @@ html, body {
     background-position: center;  
     background-repeat: no-repeat; 
   }
-  main { 
-    // background-color: lightgray; 
+  section { 
+    background-color: lightseagreen; 
     padding: 2rem 1rem;
     border-radius: 1rem;
-    box-shadow: 0 0 .5rem rgba(0,0,0,0.3);
+    // box-shadow: 0 0 .5rem rgba(0,0,0,0.3);
+    // min-width: 40%;
+    max-width: 80%;
+    // align-items: center;
+    color: #d3d3d3;
+  }
+  #select-container { 
+    border: .2rem solid red;
     display: flex;
     flex-direction: row;
-    gap: 1.5rem;   /* space between elements */
-    min-width: 5rem; 
+    // min-width: 60%;
+    justify-content: space-evenly;
     align-items: center;
+
   }
   
   select {  /* form */
@@ -35,11 +43,12 @@ html, body {
     cursor: pointer;
     outline: none;
     transition: background-color 0.3s ease;
+    
   }
   label {
     position: relative;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     font-size: 0.85rem;
     font-weight: bold;
   }

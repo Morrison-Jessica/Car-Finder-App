@@ -7,28 +7,29 @@
   <title>New ES6/SCSS Project</title>
 </head>
 <body>
-  <main>
     <section>
       <h1>Car Finder</h1>
       <p>Find your dream car by year, make, and model</p>
-      <label data-label="Year">
-        <select id="yearSelect"></select>
-      </label>
-      
-      <label data-label="Make">
-        <select id="makeSelect"></select>
-      </label>
-      
-      <label data-label="Model">
-        <select id="modelSelect"></select>
-      </label>      
-      
-      <button id="searchBtn">Search</button>
+      <div id="select-container">
+
+        <label data-label="Year">
+          <select id="yearSelect" ></select>
+        </label>
+        <label data-label="Make">
+          <select id="makeSelect"></select>
+        </label>
+        <label data-label="Model">
+          <select id="modelSelect"></select>
+        </label>
+        
+        <button id="searchBtn">Search</button>
+
+      </div>
     </section>
     <!-- <section id="results"></section> -->
 
     <!-- SHOW RESULTS IN CONSOLE LOG -->
-  </main>
+
   
 </body>
 </html>
