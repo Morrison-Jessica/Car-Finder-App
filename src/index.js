@@ -23,6 +23,8 @@ document.addEventListener("DOMContentLoaded", () => {
         .filter(car => car.year == selectedYear)
         .map(car => car.Manufacturer) // Make sure this matches your JSON key
     )];
+    // ==== Finds price for the selected options ====
+
 
     // ==== Resets Make dropdown ====
     makeSelect.innerHTML = "";
@@ -45,7 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const models = [...new Set(
       carData
         .filter(car => car.year == selectedYear && car.Manufacturer == selectedMake)
-        .map(car => car.model) // Make sure this matches your JSON key
+        .map(car => car.model) 
     )];
   // ==== Blank options until clicked ====
     modelSelect.innerHTML = "";
@@ -55,4 +57,29 @@ document.addEventListener("DOMContentLoaded", () => {
       modelSelect.appendChild(new Option(model, model));
     });
   });
+  // ==== Search Event ====
+    // ===== Search button click =====
+    const searchBtn = document.getElementById("searchBtn"); // <-- Make sure button has this ID
+    searchBtn.addEventListener("click", () => {
+      const selectedYear = yearSelect.value;
+      const selectedMake = makeSelect.value;
+      const selectedModel = modelSelect.value;
+  
+      // Find the matching car
+      const car = carData.find(
+        c =>
+          c.year == selectedYear &&
+          c.Manufacturer == selectedMake &&
+          c.model == selectedModel
+      );
+  
+      if (car) {
+        console.log(`Car: ${car.year} ${car.Manufacturer} ${car.model}`);
+        console.log(`Price: $${car.price}`);
+      } else {
+        console.log("No matching car found.");
+      }
+    });
+  
+
 });
